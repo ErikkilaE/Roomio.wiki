@@ -93,4 +93,6 @@ Sopivia komponentteja / linkkejä joita voisi tutkia / koittaa / matkia
 * https://react.rocks/tag/DatePicker
 * http://www.fullstack4u.com/react-js/top-10-react-js-calendar-examples/
 * https://www.mongodb.com/blog/post/6-rules-of-thumb-for-mongodb-schema-design-part-1
-*
+* https://angular-ui.github.io/bootstrap/#!#datepickerPopup
+* https://angular-ui.github.io/ui-calendar/
+* https://fullcalendar.io/

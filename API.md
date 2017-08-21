@@ -66,6 +66,8 @@ Query params:
 * **room** - get reservations of a room.  Room is room's ObjectId.
 * **since** - reservations starting from given date.  Value is something
   accepted by Javascript's `new Date(value)`.
+* **populate** - populate fields in query. Value is names of fields to
+  populate (see: http://mongoosejs.com/docs/populate.html).  Useful values are: _room_
 
 On success, returns:
 * Status code: 200
@@ -77,6 +79,10 @@ On success, returns:
 
 URL parameters:
 * **id** - reservation's ObjectId
+
+Query params:
+* **populate** - populate fields in query. Value is names of fields to
+  populate (see: http://mongoosejs.com/docs/populate.html).  Useful values are: _room_
 
 On success, returns:
 * Status code: 200

@@ -10,12 +10,12 @@ On success, returns:
 * Status code: 200
 * Body: array of all rooms (JSON).
 
-### GET /api/rooms/:id 
+### GET /api/rooms/:id
 
 **Get one room.**
 
-URL parameters: 
- * **id** - roomId or room's ObjectId
+URL parameters:
+* **id** - roomId or room's ObjectId
 
 On success, returns:
 * Status code: 200
@@ -24,12 +24,12 @@ On success, returns:
 Error, returns:
 * _room not found_: status code 404
 
-### POST /api/rooms 
+### POST /api/rooms
 
 **Add new room.**
 
 Body:
- * Room
+* Room
 
 On success, returns:
 * Status code: 201
@@ -38,15 +38,15 @@ On success, returns:
 Error, returns:
 * something...
 
-### PUT /api/rooms/:id 
+### PUT /api/rooms/:id
 
 **Update room details**
 
-URL parameters: 
- * **id** - roomId or room's ObjectId
+URL parameters:
+* **id** - roomId or room's ObjectId
 
 Body:
- * Updated room details
+* Updated room details
 
 On success, returns:
 * Status code: 200
@@ -58,3 +58,61 @@ Error, returns:
 
 ## Reservations
 
+### GET /api/reservations
+
+**Get list of reservations**
+
+Query params:
+* **room** - get reservations of a room.  Room is room's ObjectId.
+* **since** - reservations starting from given date.  Value is something
+  accepted by Javascript's `new Date(value)`.
+
+On success, returns:
+* Status code: 200
+* Body: array of reservations sorted from oldest to newest.  
+
+### GET /api/Reservations/:id
+
+**Get one reservation**
+
+URL parameters:
+* **id** - reservation's ObjectId
+
+On success, returns:
+* Status code: 200
+* Body: One reservation (JSON).
+
+Error, returns:
+* **reservation not found**: status code 404
+
+### POST /api/reservations
+
+**Add new reservation**
+
+Body:
+* Reservation
+
+On success, returns:
+* Status code: 201
+* Body: New reservation that was inserted to DB.
+
+Error, returns:
+* Status code: 500
+
+### PUT /api/reservations/:id
+
+**Update reservation details**
+
+URL parameters:
+* **id** - reservation's ObjectId
+
+Body:
+* Updated reservation details
+
+On success, returns:
+* Status code: 200
+* Body: updated reservation details.
+
+Error, returns:
+* **reservation not found**: status code 404
+* **other errors**: status code 500

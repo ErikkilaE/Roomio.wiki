@@ -96,3 +96,4 @@ Sopivia komponentteja / linkkejä joita voisi tutkia / koittaa / matkia
 * https://angular-ui.github.io/bootstrap/#!#datepickerPopup
 * https://angular-ui.github.io/ui-calendar/
 * https://fullcalendar.io/
+* https://medium.com/opinionated-angularjs/techniques-for-authentication-in-angularjs-applications-7bbf0346acec
